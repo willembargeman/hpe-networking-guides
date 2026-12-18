@@ -34,6 +34,9 @@ The following topics are covered in this how-to:
 > [!IMPORTANT]
 > **Disclaimer** HPE Networking did not co-author, review, or endorse this document. All content, analyses, conclusions, and recommendations are the sole responsibility of the author(s).
 
+> [!NOTE]
+> This guide does not provide CLI configuration output for 8000 series switches.
+
 ---
 
 ## Prerequisites
@@ -355,7 +358,23 @@ The following configuration steps are required:
 
 #### Enable App Recognition and Control Globally
 
-This section explains how to enable Application Recognition and Control on the switch.
+This section explains how to enable Application Recognition and Control (ARC) on the switch.
+
+### Prerequisites
+
+AOS-CX 6400v2 switches must use the v2 switch profile. ARC does not work when the v2 profile is not configured.
+
+Configure the v2 profile in the Switch Chassis Profile. Reboot the switch after changing the profile.
+
+Configuring the v2 profile in HPE Aruba Networking Central is not covered in detail in this guide.
+
+CLI configuration:
+
+```text
+profile v2-default
+```
+
+### Configuration
 
 Navigate to:
 
@@ -512,6 +531,10 @@ interface 1/1/x
     app-recognition enable
     ip flow monitor sys_cx_monitor_v4_default in
     ipv6 flow monitor sys_cx_monitor_v6_default in
+
+##AOS-CX 10.18 and later
+traffic-insight sys_cx_ti_instance_default
+    monitor sys_cx_blocked_monitor_default type policy-blocked-flows
 ```
 
 #### Application Visibility and Flow Telemetry in Aruba Central
