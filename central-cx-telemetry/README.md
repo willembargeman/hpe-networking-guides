@@ -239,7 +239,7 @@ Configure the profile with the following information.
 | **DHCPv4 Snooping Trust** | ✅ |
 | **DHCPv6 Snooping Trust** | ✅ |
 
-<img src="./screenshots/port-profile-uplink-dhcp-trust.png" alt="Switch System Telemetry Port Access events" width="60%">
+<img src="./screenshots/port-profile-uplink-dhcp-trust.png" alt="Switch System Telemetry Port Access events" width="40%">
 
 #### DHCP Snooping Profile
 
@@ -392,7 +392,7 @@ Configure the profile with the following information.
 | *Under Switch Specific Parameters* | &#xfeff; |
 | **Limit Exceed** | Log Only |
 
-<img src="./screenshots/application-experience-arc.png" alt="ARC configuration" width="75%">
+<img src="./screenshots/application-experience-arc.png" alt="ARC configuration" width="40%">
 
 > [!NOTE]
 > With the **Limit Exceed** option set to **Log Only**, warnings are logged if the session table is full. ABP inspection is not performed, and new traffic flows are not dropped.
@@ -417,7 +417,7 @@ Configure the profile with the following information.
 | --- | :-: |
 | **Enable Flow Telemetry for Central** | ✅ |
 
-<img src="./screenshots/port-profile-uplink-telemetry.png" alt="Uplink Port Profile telemetry" width="60%">
+<img src="./screenshots/port-profile-uplink-telemetry.png" alt="Uplink Port Profile telemetry" width="40%">
 
 #### ARC and Flow Telemetry Downlinks
 
@@ -440,7 +440,7 @@ Configure the profile with the following information.
 | **Enable Application Recognition** | ✅ |
 | **Enable Flow Telemetry for Central** | ✅ |
 
-<img src="./screenshots/port-profile-downlink-telemetry.png" alt="Downlink Port Profile telemetry" width="60%">
+<img src="./screenshots/port-profile-downlink-telemetry.png" alt="Downlink Port Profile telemetry" width="40%">
 
 #### Configuration Push Application Visibility and Flow Telemetry
 
